@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downdetector 's Downdetector's Downdetector's Downdetector's Downdetector Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Added badge in top-left corner matching reference design -->
+    <div class="corner-badge">5x Downdetector</div>
+
+    <main>
+        <div class="container">
+            <!-- Redesigned header to match reference with large centered title -->
+            <header class="hero">
+                <h1>Downdetector's Downdetector's Downdetector's Downdetector's Downdetector</h1>
+                <p class="subtitle">A tiny independent status checker that checks the checker that checks the checker
+                    that checks Downdetector.</p>
+            </header>
+
+            <div class="info-banner" id="infoBanner">
+                <span class="info-icon">ℹ️</span>
+                <span>Initial checks may take 30-60 seconds as we query probes across 8 global locations. Please be
+                    patient.</span>
+            </div>
+
+            <!-- Overall status banner matching reference green success style -->
+            <section class="status-banner" id="statusBanner">
+                <div class="banner-content">
+                    <h2 id="bannerTitle">All Systems Operational</h2>
+                    <p id="bannerMessage">Downdetector's Downdetector's Downdetector's Downdetector's Downdetector is responding normally.</p>
+                </div>
+            </section>
+
+            <!-- Checks section with table layout matching reference -->
+            <section class="checks-section">
+                <h3>CHECKS</h3>
+                <div class="checks-table">
+                    <div class="table-header">
+                        <div class="col-location">Location</div>
+                        <div class="col-status">Status</div>
+                        <div class="col-http">HTTP</div>
+                        <div class="col-latency">Latency</div>
+                    </div>
+                    <div class="table-body" id="checksTable">
+                        <!-- Checks will be inserted here -->
+                    </div>
+                </div>
+
+                <div class="check-meta">
+                    <span>Last checked: <span id="lastChecked">Never</span></span>
+                    <span class="separator">•</span>
+                    <span>Target: <a href="https://downdetectorsdowndetectorsdowndetectorsdowndetector.com/"
+                            target="_blank"
+                            id="targetUrl">downdetectorsdowndetectorsdowndetectorsdowndetector.com</a></span>
+                </div>
+
+                <button class="refresh-button" id="refreshButton">Refresh now</button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer with Globalping attribution matching reference style -->
+    <footer>
+        <div class="container">
+            <p>This site is not affiliated with any of the previous detectors, Downdetector, or your ISP. It simply
+                calls a Globalpings API that pings <a
+                    href="https://downdetectorsdowndetectorsdowndetectorsdowndetector.com/"
+                    target="_blank">Downdetector's Downdetector's Downdetector's Downdetector's Downdetector</a> and reports the
+                result.</p>
+            <p class="footer-attribution">Powered by <a href="https://www.globalping.io/" target="_blank">Globalping</a>
+                - A global network of probes for running network tests like ping, traceroute, DNS, and HTTP from
+                hundreds of locations worldwide.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
